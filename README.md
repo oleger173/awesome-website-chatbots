@@ -62,13 +62,18 @@ Self-host the widget or build your own bot.
 
 - [Accessible chat widget checklist](https://chatbento.com/blog/accessible-chat-widget-checklist) - Keyboard, screen-reader and contrast checks for chat widgets.
 - [Can visitors trick your website chatbot?](https://chatbento.com/blog/prompt-injection-website-chatbot) - Prompt injection explained for website owners.
+- [Chatbot launch test: 30 questions](https://chatbento.com/blog/test-ai-chatbot-before-launch) - A test script to run on a support bot before it goes live.
 - [Chatbot metrics: resolution, not deflection](https://chatbento.com/blog/chatbot-metrics-resolution-not-deflection) - Which numbers show whether a support bot works.
+- [How much does an AI chatbot cost?](https://chatbento.com/blog/ai-chatbot-cost) - Billing models compared with sourced, dated prices.
 - [The Air Canada chatbot ruling](https://chatbento.com/blog/chatbot-made-up-policy-air-canada) - What happens when a chatbot invents a policy.
 - [Website chatbots and GDPR](https://chatbento.com/blog/website-chatbot-gdpr-privacy) - Privacy basics for chat widgets.
+- [Why AI chatbots make things up](https://chatbento.com/blog/ai-chatbot-hallucinations) - The content problems behind hallucinated answers and how to fix them.
 - [Will a chat widget slow down your site?](https://chatbento.com/blog/chat-widget-page-speed-core-web-vitals) - Chat widgets and Core Web Vitals.
 
 ## Free tools
 
+- [AI chatbot cost calculator](https://chatbento.com/tools/chatbot-cost-calculator) - Compare flat monthly plans with per-seat and per-resolution pricing.
+- [Chatbot instructions generator](https://chatbento.com/tools/chatbot-instructions-generator) - Draft a support bot's instructions with handoff and safety rules by industry.
 - [Chatbot ROI calculator](https://chatbento.com/tools/chatbot-roi-calculator) - Estimate support hours and money a chatbot saves.
 - [FAQ generator](https://chatbento.com/tools/faq-generator) - Generate 10 FAQs from any web page.
 
